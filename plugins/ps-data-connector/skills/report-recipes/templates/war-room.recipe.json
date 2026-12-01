@@ -1,0 +1,3416 @@
+{
+  "report_recipe": 1,
+  "name": "War Room: {{subject}}",
+  "deck": "war-room.pptx",
+  "brief": {
+    "client": "{{brand}}",
+    "audience": "The communications lead for the moment, and the people they brief",
+    "cadence": "adhoc",
+    "comparison": "prior period",
+    "output": "deck",
+    "voice": "Plain and direct, third person, no superlatives. Lead each section with what changed or what matters, then the figure. Write dates as the deck does (Oct 15). A cause is a hypothesis unless a post or story says so.",
+    "not_from_brandwatch": [
+      "The brief slide: the moment, the report type and the questions are the user's words",
+      "Recommendations are written from the findings, not pulled"
+    ],
+    "sections": [
+      {
+        "id": "headline",
+        "title": "Executive summary",
+        "answers": "How is the moment landing: how much conversation against the baseline, what drove it, and how it is received?",
+        "fields": [
+          "kpis.volume",
+          "kpis.volume_prior",
+          "kpis.volume_change_pct",
+          "kpis.reach",
+          "kpis.reach_change_pct",
+          "kpis.peak_day",
+          "kpis.negative_pct",
+          "kpis.negative_change_pts",
+          "ranked_lists.days_by_volume",
+          "kpis.topic_1_volume",
+          "kpis.topic_2_volume",
+          "kpis.topic_3_volume",
+          "kpis.topic_4_volume",
+          "kpis.topic_5_volume",
+          "kpis.daily_avg",
+          "kpis.baseline_daily_avg",
+          "kpis.lift_vs_baseline",
+          "kpis.peak_vs_baseline",
+          "kpis.peak_week",
+          "kpis.topic_6_volume",
+          "kpis.topic_1_share_pct",
+          "kpis.topic_2_share_pct",
+          "kpis.topic_3_share_pct",
+          "kpis.topic_4_share_pct",
+          "kpis.topic_5_share_pct",
+          "kpis.topic_6_share_pct",
+          "lists.topics_by_share"
+        ],
+        "guidance": "Five findings at most, each a sentence a comms lead can repeat, then the figure behind it. If the intake lists questions the report must answer, answer each in a sentence from these fields; if the intake lists objectives, say in a line how the moment did against each. One the fields cannot answer is named as such, never guessed at."
+      },
+      {
+        "id": "volume",
+        "title": "Volume against the baseline",
+        "answers": "How far above the baseline did the moment run, which days drove it, and what happened on each?",
+        "fields": [
+          "series.daily_volume",
+          "ranked_lists.days_by_volume",
+          "kpis.peak_day",
+          "ranked_lists.stories_by_reach",
+          "ranked_lists.posts_by_engagement",
+          "series.daily_trend",
+          "ranked_lists.trend_days_by_volume",
+          "kpis.baseline_daily_avg",
+          "kpis.daily_avg",
+          "kpis.peak_vs_baseline",
+          "kpis.peak_week"
+        ],
+        "guidance": "The daily chart runs from the start of the baseline to the period's end. Name what happened on each peak day only when a story or post that day says so."
+      },
+      {
+        "id": "narratives",
+        "title": "Key narratives",
+        "answers": "What are people talking about, and where is the reaction negative?",
+        "fields": [
+          "ranked_lists.topic_1_by_sentiment",
+          "ranked_lists.topic_2_by_sentiment",
+          "ranked_lists.topic_3_by_sentiment",
+          "ranked_lists.topic_4_by_sentiment",
+          "ranked_lists.topic_5_by_sentiment",
+          "kpis.topic_1_volume",
+          "kpis.topic_2_volume",
+          "kpis.topic_3_volume",
+          "kpis.topic_4_volume",
+          "kpis.topic_5_volume",
+          "kpis.volume",
+          "ranked_lists.topic_6_by_sentiment",
+          "kpis.topic_6_volume",
+          "kpis.topic_1_share_pct",
+          "kpis.topic_2_share_pct",
+          "kpis.topic_3_share_pct",
+          "kpis.topic_4_share_pct",
+          "kpis.topic_5_share_pct",
+          "kpis.topic_6_share_pct",
+          "lists.topics_by_share"
+        ],
+        "guidance": "The topic rows are sorted by share of mentions, highest first: write each row's line for the topic lists.topics_by_share names in that row. One line per topic: what it said and how it was received. The footnote says orange bars are the two topics with the highest negative share; topics can overlap, say so once. If the intake lists key messages, say for each whether a topic tracks it and how that topic landed; a key message no topic tracks was not measured: say so once."
+      },
+      {
+        "id": "sentiment",
+        "title": "Reception",
+        "answers": "How positive or negative is the conversation against the baseline, and what drives the negative share?",
+        "fields": [
+          "ranked_lists.sentiment_split",
+          "kpis.positive_pct",
+          "kpis.negative_pct",
+          "kpis.negative_change_pts",
+          "kpis.negative_reach",
+          "ranked_lists.negative_posts_by_reach"
+        ],
+        "guidance": ""
+      },
+      {
+        "id": "coverage",
+        "title": "Top coverage",
+        "answers": "Which news stories reached the most people, and what did they say?",
+        "fields": [
+          "ranked_lists.stories_by_reach",
+          "ranked_lists.news_domains_by_volume",
+          "kpis.news_volume"
+        ],
+        "guidance": "One line per story: what it reported, in your words, not its headline again. The list keeps one story per outlet and leaves out news aggregators (MSN, Yahoo and the like)."
+      },
+      {
+        "id": "voices",
+        "title": "Voices and hashtags",
+        "answers": "Which accounts and hashtags carried the conversation?",
+        "fields": [
+          "ranked_lists.authors_by_volume",
+          "ranked_lists.posts_by_engagement",
+          "ranked_lists.hashtags_by_volume",
+          "kpis.originals_volume",
+          "ranked_lists.x_posts_by_reach",
+          "ranked_lists.own_posts_by_engagement"
+        ],
+        "guidance": "Accounts, posts and hashtags cover the baseline and the period together; say so. Name accounts only from the fields."
+      },
+      {
+        "id": "recommendations",
+        "title": "Recommendations",
+        "answers": "What should the brand do next, and which finding is each move based on?",
+        "fields": [
+          "kpis.negative_pct",
+          "ranked_lists.topic_1_by_sentiment",
+          "ranked_lists.topic_2_by_sentiment",
+          "ranked_lists.topic_3_by_sentiment",
+          "ranked_lists.topic_4_by_sentiment",
+          "ranked_lists.topic_5_by_sentiment",
+          "ranked_lists.negative_posts_by_reach",
+          "ranked_lists.topic_6_by_sentiment"
+        ],
+        "guidance": "Three moves at most, each with the finding it rests on. Where the intake gives objectives, tie each move to the objective it serves."
+      }
+    ],
+    "parameters": [
+      {
+        "name": "project_id",
+        "ask": "Which Brandwatch project holds the moment's coverage?",
+        "kind": "project",
+        "example": "1998393384"
+      },
+      {
+        "name": "query_ids",
+        "ask": "Which queries in it cover the moment?",
+        "kind": "queries",
+        "example": "[2003911101]"
+      },
+      {
+        "name": "timezone",
+        "ask": "Which timezone do the report's days run in?",
+        "kind": "timezone",
+        "example": "America/New_York"
+      },
+      {
+        "name": "brand",
+        "ask": "Which brand is the report for?",
+        "kind": "text",
+        "example": "Rockstar"
+      },
+      {
+        "name": "subject",
+        "ask": "What is the moment called in the report?",
+        "kind": "text",
+        "example": "Grand Theft Auto VI launch"
+      },
+      {
+        "name": "moment",
+        "ask": "In a sentence or two, what is the moment? (It goes on the brief slide.)",
+        "kind": "text",
+        "example": "Rockstar releases Grand Theft Auto VI on Nov 19, on PS5 and Xbox Series X|S."
+      },
+      {
+        "name": "market",
+        "ask": "Which market and language does the report cover?",
+        "kind": "text",
+        "example": "Global, English"
+      },
+      {
+        "name": "topic_1",
+        "ask": "Topic 1: a label and its search (or leave it out).",
+        "kind": "topic",
+        "optional": true,
+        "example": "Price: price OR \"how much\" OR cost"
+      },
+      {
+        "name": "topic_2",
+        "ask": "Topic 2: a label and its search (or leave it out).",
+        "kind": "topic",
+        "optional": true,
+        "example": "Price: price OR \"how much\" OR cost"
+      },
+      {
+        "name": "topic_3",
+        "ask": "Topic 3: a label and its search (or leave it out).",
+        "kind": "topic",
+        "optional": true,
+        "example": "Price: price OR \"how much\" OR cost"
+      },
+      {
+        "name": "topic_4",
+        "ask": "Topic 4: a label and its search (or leave it out).",
+        "kind": "topic",
+        "optional": true,
+        "example": "Price: price OR \"how much\" OR cost"
+      },
+      {
+        "name": "topic_5",
+        "ask": "Topic 5: a label and its search (or leave it out).",
+        "kind": "topic",
+        "optional": true,
+        "example": "Price: price OR \"how much\" OR cost"
+      },
+      {
+        "name": "topic_6",
+        "ask": "Topic 6: a label and its search (or leave it out).",
+        "kind": "topic",
+        "optional": true,
+        "example": "Price: price OR \"how much\" OR cost"
+      },
+      {
+        "name": "own_account",
+        "ask": "The brand's own account handle, without the @, for the own-account panel (leave it out if there is none: the panel is left empty).",
+        "kind": "text",
+        "optional": true,
+        "example": "rockstargames"
+      },
+      {
+        "name": "objectives",
+        "ask": "Optional: what is the moment meant to achieve? (Objectives the report should judge it against.)",
+        "kind": "intake",
+        "optional": true,
+        "example": "Lift conversation well above the pre-launch baseline; keep the negative share under 15%"
+      },
+      {
+        "name": "questions",
+        "ask": "Optional: which questions must the report answer?",
+        "kind": "intake",
+        "optional": true,
+        "example": "Did the soundtrack reveal land? Is the price a problem?"
+      },
+      {
+        "name": "key_messages",
+        "ask": "Optional: which key messages should land? (To measure one, give it a topic slot with its own search too.)",
+        "kind": "intake",
+        "optional": true,
+        "example": "The most detailed open world Rockstar has built; worth the price"
+      },
+      {
+        "name": "audience",
+        "ask": "Optional: who reads the report, if not the comms lead?",
+        "kind": "intake",
+        "optional": true,
+        "example": "The client's CMO and the agency account team"
+      }
+    ]
+  },
+  "recipe": {
+    "recipe_version": 1,
+    "report_type": "war_room",
+    "client": "{{brand}}",
+    "cadence": "adhoc",
+    "project_id": "{{project_id}}",
+    "timezone": "{{timezone}}",
+    "scope": {
+      "retweets": "include",
+      "query_ids": "{{query_ids}}"
+    },
+    "pulls": {
+      "totals": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "compare": "prior"
+      },
+      "sentiment": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "sentiment"
+        ],
+        "compare": "prior"
+      },
+      "days": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "days"
+        ]
+      },
+      "trend": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "days"
+        ],
+        "window": "with_prior"
+      },
+      "weeks": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume"
+        ],
+        "by": [
+          "weeks"
+        ]
+      },
+      "sources": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "pageTypes"
+        ],
+        "compare": "prior"
+      },
+      "topic_1": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "sentiment"
+        ],
+        "filters": {
+          "search": "{{topic_1_search}}"
+        },
+        "compare": "prior"
+      },
+      "topic_2": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "sentiment"
+        ],
+        "filters": {
+          "search": "{{topic_2_search}}"
+        },
+        "compare": "prior"
+      },
+      "topic_3": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "sentiment"
+        ],
+        "filters": {
+          "search": "{{topic_3_search}}"
+        },
+        "compare": "prior"
+      },
+      "topic_4": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "sentiment"
+        ],
+        "filters": {
+          "search": "{{topic_4_search}}"
+        },
+        "compare": "prior"
+      },
+      "topic_5": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "sentiment"
+        ],
+        "filters": {
+          "search": "{{topic_5_search}}"
+        },
+        "compare": "prior"
+      },
+      "authors": {
+        "kind": "top",
+        "of": "authors",
+        "order": "volume",
+        "limit": 10,
+        "window": "with_prior"
+      },
+      "outlets": {
+        "kind": "top",
+        "of": "sites",
+        "order": "volume",
+        "limit": 10,
+        "filters": {
+          "page_types": [
+            "news"
+          ]
+        }
+      },
+      "news": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume"
+        ],
+        "filters": {
+          "page_types": [
+            "news"
+          ]
+        }
+      },
+      "originals": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume"
+        ],
+        "retweets": "exclude"
+      },
+      "hashtags": {
+        "kind": "topics",
+        "extract": [
+          "hashtags"
+        ],
+        "order": "volume",
+        "limit": 10,
+        "retweets": "exclude",
+        "window": "with_prior"
+      },
+      "stories": {
+        "kind": "mentions",
+        "order": "reachEstimate",
+        "limit": 10,
+        "dedupe": [
+          "title",
+          "domain"
+        ],
+        "filters": {
+          "page_types": [
+            "news"
+          ],
+          "exclude": "site:msn.com OR site:yahoo.com OR site:aol.com OR site:newsbreak.com OR site:flipboard.com OR site:smartnews.com OR site:ground.news OR site:inkl.com OR site:headtopics.com OR site:newsnow.co.uk OR site:newsnow.com OR site:biztoc.com OR site:dnyuz.com OR site:moreover.com OR site:pressreader.com OR site:news.google.com"
+        }
+      },
+      "posts": {
+        "kind": "mentions",
+        "order": "engagementScore",
+        "limit": 10,
+        "fields": [
+          "title",
+          "url",
+          "publication",
+          "domain",
+          "author",
+          "date",
+          "page_type",
+          "sentiment",
+          "reachEstimate",
+          "engagementScore",
+          "snippet"
+        ],
+        "filters": {
+          "page_types": [
+            "instagram",
+            "instagram_public",
+            "facebook",
+            "facebook_public",
+            "tiktok",
+            "youtube",
+            "reddit"
+          ]
+        },
+        "window": "with_prior"
+      },
+      "negative_posts": {
+        "kind": "mentions",
+        "order": "reachEstimate",
+        "limit": 5,
+        "fields": [
+          "title",
+          "url",
+          "publication",
+          "author",
+          "date",
+          "page_type",
+          "sentiment",
+          "reachEstimate",
+          "snippet"
+        ],
+        "filters": {
+          "sentiments": [
+            "negative"
+          ]
+        }
+      },
+      "topic_6": {
+        "kind": "aggregate",
+        "metrics": [
+          "volume",
+          "reachEstimate"
+        ],
+        "by": [
+          "sentiment"
+        ],
+        "filters": {
+          "search": "{{topic_6_search}}"
+        },
+        "compare": "prior"
+      },
+      "x_posts": {
+        "kind": "mentions",
+        "order": "reachEstimate",
+        "limit": 10,
+        "window": "with_prior",
+        "fields": [
+          "title",
+          "url",
+          "publication",
+          "author",
+          "date",
+          "page_type",
+          "sentiment",
+          "reachEstimate",
+          "snippet"
+        ],
+        "filters": {
+          "page_types": [
+            "twitter"
+          ]
+        }
+      },
+      "own_posts": {
+        "kind": "mentions",
+        "order": "engagementScore",
+        "limit": 5,
+        "window": "with_prior",
+        "fields": [
+          "title",
+          "url",
+          "publication",
+          "author",
+          "date",
+          "page_type",
+          "reachEstimate",
+          "engagementScore",
+          "snippet"
+        ],
+        "filters": {
+          "search": "author:{{own_account}}"
+        }
+      }
+    },
+    "outputs": {
+      "kpis": {
+        "volume": {
+          "sum": "totals.volume"
+        },
+        "volume_prior": {
+          "prior": "totals.volume"
+        },
+        "volume_change_pct": {
+          "change_pct": "totals.volume"
+        },
+        "reach": {
+          "sum": "totals.reachEstimate"
+        },
+        "reach_prior": {
+          "prior": "totals.reachEstimate"
+        },
+        "reach_change_pct": {
+          "change_pct": "totals.reachEstimate"
+        },
+        "peak_day": {
+          "peak": "days.volume"
+        },
+        "originals_volume": {
+          "sum": "originals.volume"
+        },
+        "news_volume": {
+          "sum": "news.volume"
+        },
+        "negative_reach": {
+          "sum": "sentiment.reachEstimate",
+          "where": {
+            "sentiment": "negative"
+          }
+        },
+        "positive_pct": {
+          "share": "sentiment.volume",
+          "where": {
+            "sentiment": "positive"
+          }
+        },
+        "positive_change_pts": {
+          "share_change_pts": "sentiment.volume",
+          "where": {
+            "sentiment": "positive"
+          }
+        },
+        "neutral_pct": {
+          "share": "sentiment.volume",
+          "where": {
+            "sentiment": "neutral"
+          }
+        },
+        "neutral_change_pts": {
+          "share_change_pts": "sentiment.volume",
+          "where": {
+            "sentiment": "neutral"
+          }
+        },
+        "negative_pct": {
+          "share": "sentiment.volume",
+          "where": {
+            "sentiment": "negative"
+          }
+        },
+        "negative_change_pts": {
+          "share_change_pts": "sentiment.volume",
+          "where": {
+            "sentiment": "negative"
+          }
+        },
+        "topic_1_volume": {
+          "sum": "topic_1.volume"
+        },
+        "topic_2_volume": {
+          "sum": "topic_2.volume"
+        },
+        "topic_3_volume": {
+          "sum": "topic_3.volume"
+        },
+        "topic_4_volume": {
+          "sum": "topic_4.volume"
+        },
+        "topic_5_volume": {
+          "sum": "topic_5.volume"
+        },
+        "topic_6_volume": {
+          "sum": "topic_6.volume"
+        },
+        "days_count": {
+          "count": "days"
+        },
+        "trend_days": {
+          "count": "trend"
+        },
+        "baseline_days": {
+          "difference": [
+            "kpi:trend_days",
+            "kpi:days_count"
+          ]
+        },
+        "daily_avg": {
+          "ratio": [
+            "kpi:volume",
+            "kpi:days_count"
+          ],
+          "decimals": 0
+        },
+        "baseline_daily_avg": {
+          "ratio": [
+            "kpi:volume_prior",
+            "kpi:baseline_days"
+          ],
+          "decimals": 0
+        },
+        "lift_vs_baseline": {
+          "ratio": [
+            "kpi:daily_avg",
+            "kpi:baseline_daily_avg"
+          ],
+          "decimals": 1
+        },
+        "peak_day_volume": {
+          "max": "days.volume"
+        },
+        "peak_vs_baseline": {
+          "ratio": [
+            "kpi:peak_day_volume",
+            "kpi:baseline_daily_avg"
+          ],
+          "decimals": 1
+        },
+        "peak_week": {
+          "peak": "weeks.volume"
+        },
+        "topic_1_share_pct": {
+          "ratio": [
+            "kpi:topic_1_volume",
+            "kpi:volume"
+          ],
+          "percent": true
+        },
+        "topic_2_share_pct": {
+          "ratio": [
+            "kpi:topic_2_volume",
+            "kpi:volume"
+          ],
+          "percent": true
+        },
+        "topic_3_share_pct": {
+          "ratio": [
+            "kpi:topic_3_volume",
+            "kpi:volume"
+          ],
+          "percent": true
+        },
+        "topic_4_share_pct": {
+          "ratio": [
+            "kpi:topic_4_volume",
+            "kpi:volume"
+          ],
+          "percent": true
+        },
+        "topic_5_share_pct": {
+          "ratio": [
+            "kpi:topic_5_volume",
+            "kpi:volume"
+          ],
+          "percent": true
+        },
+        "topic_6_share_pct": {
+          "ratio": [
+            "kpi:topic_6_volume",
+            "kpi:volume"
+          ],
+          "percent": true
+        }
+      },
+      "ranked_lists": {
+        "sources_by_volume": {
+          "from": "sources",
+          "value": "volume",
+          "share": true,
+          "compare": true,
+          "limit": 8
+        },
+        "sentiment_split": {
+          "from": "sentiment",
+          "value": "volume",
+          "share": true,
+          "compare": true
+        },
+        "days_by_volume": {
+          "from": "days",
+          "value": "volume",
+          "entity": "date",
+          "limit": 5
+        },
+        "topic_1_by_sentiment": {
+          "from": "topic_1",
+          "value": "volume",
+          "share": true,
+          "compare": true,
+          "extra": [
+            "reachEstimate"
+          ]
+        },
+        "topic_2_by_sentiment": {
+          "from": "topic_2",
+          "value": "volume",
+          "share": true,
+          "compare": true,
+          "extra": [
+            "reachEstimate"
+          ]
+        },
+        "topic_3_by_sentiment": {
+          "from": "topic_3",
+          "value": "volume",
+          "share": true,
+          "compare": true,
+          "extra": [
+            "reachEstimate"
+          ]
+        },
+        "topic_4_by_sentiment": {
+          "from": "topic_4",
+          "value": "volume",
+          "share": true,
+          "compare": true,
+          "extra": [
+            "reachEstimate"
+          ]
+        },
+        "topic_5_by_sentiment": {
+          "from": "topic_5",
+          "value": "volume",
+          "share": true,
+          "compare": true,
+          "extra": [
+            "reachEstimate"
+          ]
+        },
+        "authors_by_volume": {
+          "from": "authors",
+          "value": "volume",
+          "limit": 10
+        },
+        "news_domains_by_volume": {
+          "from": "outlets",
+          "value": "volume",
+          "limit": 10
+        },
+        "hashtags_by_volume": {
+          "from": "hashtags",
+          "value": "volume",
+          "extra": [
+            "positive",
+            "neutral",
+            "negative"
+          ],
+          "limit": 10,
+          "extra_pct": true
+        },
+        "stories_by_reach": {
+          "from": "stories",
+          "value": "reachEstimate",
+          "entity": "title",
+          "limit": 5
+        },
+        "posts_by_engagement": {
+          "from": "posts",
+          "value": "engagementScore",
+          "entity": "title",
+          "limit": 5
+        },
+        "negative_posts_by_reach": {
+          "from": "negative_posts",
+          "value": "reachEstimate",
+          "entity": "title",
+          "limit": 5
+        },
+        "topic_6_by_sentiment": {
+          "from": "topic_6",
+          "value": "volume",
+          "share": true,
+          "compare": true,
+          "extra": [
+            "reachEstimate"
+          ]
+        },
+        "trend_days_by_volume": {
+          "from": "trend",
+          "value": "volume",
+          "entity": "date",
+          "limit": 5
+        },
+        "x_posts_by_reach": {
+          "from": "x_posts",
+          "value": "reachEstimate",
+          "entity": "title",
+          "limit": 5
+        },
+        "own_posts_by_engagement": {
+          "from": "own_posts",
+          "value": "engagementScore",
+          "entity": "title",
+          "limit": 5
+        },
+        "source_names": {
+          "from": "sources",
+          "value": "volume",
+          "limit": 25
+        }
+      },
+      "series": {
+        "daily_volume": {
+          "from": "days",
+          "values": [
+            "volume",
+            "reachEstimate"
+          ]
+        },
+        "daily_trend": {
+          "from": "trend",
+          "values": [
+            "volume",
+            "reachEstimate"
+          ]
+        }
+      }
+    }
+  },
+  "built": {
+    "on": "2026-11-18",
+    "from": "the retired War Room report skill's numbers and mentions recipes, with an optional intake (objectives, questions, key messages, audience) in place of its finding ledger, after-action arc and scorecard",
+    "note": "A template: fill it with the user's answers, then validate before the first run. It ships its own deck (war-room.pptx) with the deck map drawn on it, so a run needs no upload."
+  },
+  "deck_map": {
+    "map_version": 1,
+    "lists": {
+      "topics_by_share": {
+        "rows": [
+          {
+            "name": "{topic_1_label}",
+            "value": "kpis.topic_1_share_pct",
+            "volume": "kpis.topic_1_volume",
+            "negative_pct": "ranked_lists.topic_1_by_sentiment[negative].share_pct",
+            "positive_pct": "ranked_lists.topic_1_by_sentiment[positive].share_pct"
+          },
+          {
+            "name": "{topic_2_label}",
+            "value": "kpis.topic_2_share_pct",
+            "volume": "kpis.topic_2_volume",
+            "negative_pct": "ranked_lists.topic_2_by_sentiment[negative].share_pct",
+            "positive_pct": "ranked_lists.topic_2_by_sentiment[positive].share_pct"
+          },
+          {
+            "name": "{topic_3_label}",
+            "value": "kpis.topic_3_share_pct",
+            "volume": "kpis.topic_3_volume",
+            "negative_pct": "ranked_lists.topic_3_by_sentiment[negative].share_pct",
+            "positive_pct": "ranked_lists.topic_3_by_sentiment[positive].share_pct"
+          },
+          {
+            "name": "{topic_4_label}",
+            "value": "kpis.topic_4_share_pct",
+            "volume": "kpis.topic_4_volume",
+            "negative_pct": "ranked_lists.topic_4_by_sentiment[negative].share_pct",
+            "positive_pct": "ranked_lists.topic_4_by_sentiment[positive].share_pct"
+          },
+          {
+            "name": "{topic_5_label}",
+            "value": "kpis.topic_5_share_pct",
+            "volume": "kpis.topic_5_volume",
+            "negative_pct": "ranked_lists.topic_5_by_sentiment[negative].share_pct",
+            "positive_pct": "ranked_lists.topic_5_by_sentiment[positive].share_pct"
+          },
+          {
+            "name": "{topic_6_label}",
+            "value": "kpis.topic_6_share_pct",
+            "volume": "kpis.topic_6_volume",
+            "negative_pct": "ranked_lists.topic_6_by_sentiment[negative].share_pct",
+            "positive_pct": "ranked_lists.topic_6_by_sentiment[positive].share_pct"
+          }
+        ],
+        "sort": "value"
+      }
+    },
+    "targets": [
+      {
+        "id": "cover-subject",
+        "what": "The moment, on the cover",
+        "kind": "label",
+        "slide": {
+          "number": 1,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 1",
+          "id": 4,
+          "position": {
+            "left": 548640,
+            "top": 3246120
+          }
+        },
+        "data": {
+          "template": "{subject}"
+        }
+      },
+      {
+        "id": "brief-title",
+        "what": "Brief slide title",
+        "kind": "label",
+        "slide": {
+          "number": 2,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 3,
+          "position": {
+            "left": 548640,
+            "top": 676656
+          }
+        },
+        "data": {
+          "template": "A launch tracker for {subject}"
+        }
+      },
+      {
+        "id": "brief-moment",
+        "what": "The moment, in the user's words",
+        "kind": "label",
+        "slide": {
+          "number": 2,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 4",
+          "id": 6,
+          "position": {
+            "left": 777240,
+            "top": 2286000
+          }
+        },
+        "data": {
+          "template": "{moment}"
+        },
+        "needs": "moment"
+      },
+      {
+        "id": "brief-market",
+        "what": "Market and language",
+        "kind": "label",
+        "slide": {
+          "number": 2,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 25",
+          "id": 27,
+          "position": {
+            "left": 8887968,
+            "top": 5678424
+          }
+        },
+        "data": {
+          "template": "{market}"
+        },
+        "needs": "market"
+      },
+      {
+        "id": "brief-window",
+        "what": "Report window",
+        "kind": "label",
+        "slide": {
+          "number": 2,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 19",
+          "id": 21,
+          "position": {
+            "left": 548640,
+            "top": 5678424
+          }
+        },
+        "data": {
+          "template": "{period_start:%b %-d} – {period_end:%b %-d}"
+        }
+      },
+      {
+        "id": "brief-baseline",
+        "what": "Compared with",
+        "kind": "label",
+        "slide": {
+          "number": 2,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 21",
+          "id": 23,
+          "position": {
+            "left": 3328416,
+            "top": 5678424
+          }
+        },
+        "data": {
+          "template": "{prior_start:%b %-d}–{prior_end:%-d}"
+        }
+      },
+      {
+        "id": "brief-sources",
+        "what": "Sources with mentions in the period, busiest first",
+        "kind": "text",
+        "slide": {
+          "number": 2,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 23",
+          "id": 25,
+          "position": {
+            "left": 6108192,
+            "top": 5678424
+          }
+        },
+        "data": {
+          "value": "ranked_lists.source_names",
+          "format": "names:5"
+        }
+      },
+      {
+        "id": "exec-title",
+        "what": "Summary headline",
+        "kind": "narrative",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 3,
+          "position": {
+            "left": 548640,
+            "top": 676656
+          }
+        },
+        "data": {
+          "section": "headline"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 100,
+          "template_chars": 84
+        }
+      },
+      {
+        "id": "exec-mentions-label",
+        "what": "Mentions tile label",
+        "kind": "label",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 3",
+          "id": 5,
+          "position": {
+            "left": 822960,
+            "top": 2103120
+          }
+        },
+        "data": {
+          "template": "Mentions, {period_start:%b %-d} – {period_end:%b %-d}",
+          "case": "upper"
+        }
+      },
+      {
+        "id": "exec-mentions",
+        "what": "Mentions",
+        "kind": "text",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 4",
+          "id": 6,
+          "position": {
+            "left": 822960,
+            "top": 2423160
+          }
+        },
+        "data": {
+          "value": "kpis.volume",
+          "format": "abbr"
+        }
+      },
+      {
+        "id": "exec-lift",
+        "what": "Daily average against the baseline",
+        "kind": "text",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 5",
+          "id": 7,
+          "position": {
+            "left": 822960,
+            "top": 3429000
+          }
+        },
+        "data": {
+          "value": "kpis.lift_vs_baseline",
+          "format": "dec1",
+          "template": "{value}×"
+        }
+      },
+      {
+        "id": "exec-baseline",
+        "what": "Baseline daily average",
+        "kind": "text",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 6",
+          "id": 8,
+          "position": {
+            "left": 822960,
+            "top": 4160520
+          }
+        },
+        "data": {
+          "value": "kpis.baseline_daily_avg",
+          "format": "int",
+          "template": "the daily average for {prior_start:%b %-d}–{prior_end:%-d} ({value} a day)"
+        }
+      },
+      {
+        "id": "exec-week",
+        "what": "Busiest week",
+        "kind": "text",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 7",
+          "id": 9,
+          "position": {
+            "left": 822960,
+            "top": 5120640
+          }
+        },
+        "data": {
+          "values": {
+            "w": {
+              "value": "kpis.peak_week.label",
+              "format": "week"
+            },
+            "v": {
+              "value": "kpis.peak_week.value",
+              "format": "int"
+            }
+          },
+          "template": "{w} was the busiest week, with {v} mentions."
+        }
+      },
+      {
+        "id": "exec-finding-1",
+        "what": "Finding 1",
+        "kind": "narrative",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 9",
+          "id": 11,
+          "position": {
+            "left": 4617720,
+            "top": 1847088
+          }
+        },
+        "data": {
+          "section": "headline"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 299,
+          "template_chars": 196
+        }
+      },
+      {
+        "id": "exec-finding-2",
+        "what": "Finding 2",
+        "kind": "narrative",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 11",
+          "id": 13,
+          "position": {
+            "left": 4617720,
+            "top": 2715768
+          }
+        },
+        "data": {
+          "section": "headline"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 299,
+          "template_chars": 201
+        }
+      },
+      {
+        "id": "exec-finding-3",
+        "what": "Finding 3",
+        "kind": "narrative",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 13",
+          "id": 15,
+          "position": {
+            "left": 4617720,
+            "top": 3584448
+          }
+        },
+        "data": {
+          "section": "headline"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 299,
+          "template_chars": 214
+        }
+      },
+      {
+        "id": "exec-finding-4",
+        "what": "Finding 4",
+        "kind": "narrative",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 15",
+          "id": 17,
+          "position": {
+            "left": 4617720,
+            "top": 4453128
+          }
+        },
+        "data": {
+          "section": "headline"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 299,
+          "template_chars": 208
+        }
+      },
+      {
+        "id": "exec-finding-5",
+        "what": "Finding 5",
+        "kind": "narrative",
+        "slide": {
+          "number": 4,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 17",
+          "id": 19,
+          "position": {
+            "left": 4617720,
+            "top": 5321808
+          }
+        },
+        "data": {
+          "section": "headline"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 299,
+          "template_chars": 166
+        }
+      },
+      {
+        "id": "volume-title",
+        "what": "Volume headline",
+        "kind": "narrative",
+        "slide": {
+          "number": 5,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 3,
+          "position": {
+            "left": 548640,
+            "top": 676656
+          }
+        },
+        "data": {
+          "section": "volume"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 100,
+          "template_chars": 94
+        }
+      },
+      {
+        "id": "volume-chart",
+        "what": "Mentions per day, baseline and period",
+        "kind": "chart",
+        "slide": {
+          "number": 5,
+          "title": null
+        },
+        "shape": {
+          "name": "Chart 0",
+          "id": 4,
+          "position": {
+            "left": 411480,
+            "top": 1783080
+          }
+        },
+        "data": {
+          "rows": "series.daily_trend",
+          "category": "date",
+          "category_format": "date:%b %-d",
+          "series": [
+            {
+              "series": "Mentions per day",
+              "value": "volume",
+              "pick": {
+                "except_top": 4
+              }
+            },
+            {
+              "series": "Peak days",
+              "value": "volume",
+              "pick": {
+                "top": 4
+              }
+            },
+            {
+              "series": "{prior_start:%b %-d}–{prior_end:%-d} daily average",
+              "constant": "kpis.baseline_daily_avg"
+            }
+          ]
+        },
+        "expect": {
+          "chart_type": "COLUMN_STACKED+LINE",
+          "series": [
+            "Mentions per day",
+            "Peak days",
+            "Oct 1–14 daily average"
+          ]
+        }
+      },
+      {
+        "id": "volume-caption",
+        "what": "Chart caption",
+        "kind": "label",
+        "slide": {
+          "number": 5,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 5,
+          "position": {
+            "left": 548640,
+            "top": 5870448
+          }
+        },
+        "data": {
+          "template": "Mentions per day, Central Time, {prior_start:%b %-d} to {period_end:%b %-d}."
+        }
+      },
+      {
+        "id": "volume-peak-1",
+        "what": "Peak 1: date, mentions and what happened",
+        "kind": "narrative",
+        "slide": {
+          "number": 5,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 6",
+          "id": 9,
+          "position": {
+            "left": 8732520,
+            "top": 2240280
+          }
+        },
+        "data": {
+          "section": "volume"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 165,
+          "template_chars": 162
+        }
+      },
+      {
+        "id": "volume-peak-2",
+        "what": "Peak 2: date, mentions and what happened",
+        "kind": "narrative",
+        "slide": {
+          "number": 5,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 8",
+          "id": 11,
+          "position": {
+            "left": 8732520,
+            "top": 3227832
+          }
+        },
+        "data": {
+          "section": "volume"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 165,
+          "template_chars": 110
+        }
+      },
+      {
+        "id": "volume-peak-3",
+        "what": "Peak 3: date, mentions and what happened",
+        "kind": "narrative",
+        "slide": {
+          "number": 5,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 10",
+          "id": 13,
+          "position": {
+            "left": 8732520,
+            "top": 4215384
+          }
+        },
+        "data": {
+          "section": "volume"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 165,
+          "template_chars": 110
+        }
+      },
+      {
+        "id": "volume-peak-4",
+        "what": "Peak 4: date, mentions and what happened",
+        "kind": "narrative",
+        "slide": {
+          "number": 5,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 12",
+          "id": 15,
+          "position": {
+            "left": 8732520,
+            "top": 5202936
+          }
+        },
+        "data": {
+          "section": "volume"
+        },
+        "budget": {
+          "paragraphs": 2,
+          "chars": 165,
+          "template_chars": 75
+        }
+      },
+      {
+        "id": "topics-title",
+        "what": "Narratives headline",
+        "kind": "narrative",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 3,
+          "position": {
+            "left": 548640,
+            "top": 676656
+          }
+        },
+        "data": {
+          "section": "narratives"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 113,
+          "template_chars": 113
+        }
+      },
+      {
+        "id": "topic-1-name",
+        "what": "Topic in row 1 (topics sorted by share of mentions)",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 6",
+          "id": 8,
+          "position": {
+            "left": 548640,
+            "top": 2121408
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.0.name",
+          "format": "text",
+          "absent": "blank"
+        },
+        "needs": "topic_1_label"
+      },
+      {
+        "id": "topic-share-chart",
+        "what": "Share of mentions per topic, highest first; orange marks the two topics with the highest negative share",
+        "kind": "chart",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Topic share chart",
+          "id": 45,
+          "position": {
+            "left": 3566160,
+            "top": 1947672
+          }
+        },
+        "data": {
+          "rows": "lists.topics_by_share",
+          "category": "name",
+          "series": [
+            {
+              "series": "Share of mentions",
+              "value": "value"
+            }
+          ],
+          "fill": {
+            "top": 2,
+            "by": "negative_pct",
+            "then": "F7922E",
+            "else": "0A8FAD"
+          },
+          "pad": 6,
+          "scale": 0.01
+        },
+        "policy": {
+          "axis": "free"
+        },
+        "expect": {
+          "chart_type": "BAR_CLUSTERED",
+          "series": [
+            "Share of mentions"
+          ]
+        }
+      },
+      {
+        "id": "topic-1-volume",
+        "what": "Mentions of the topic in row 1",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 9",
+          "id": 11,
+          "position": {
+            "left": 3566160,
+            "top": 2414016
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.0.volume",
+          "format": "int",
+          "template": "{value} mentions",
+          "absent": "blank"
+        },
+        "needs": "topic_1_label"
+      },
+      {
+        "id": "topic-1-text",
+        "what": "Row 1 of lists.topics_by_share (the topic named there): what it said and how it was received",
+        "kind": "narrative",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 10",
+          "id": 12,
+          "position": {
+            "left": 6172200,
+            "top": 2112264
+          }
+        },
+        "data": {
+          "section": "narratives"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 198,
+          "template_chars": 138
+        },
+        "needs": "topic_1_label"
+      },
+      {
+        "id": "topic-2-name",
+        "what": "Topic in row 2 (topics sorted by share of mentions)",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 12",
+          "id": 14,
+          "position": {
+            "left": 548640,
+            "top": 2761488
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.1.name",
+          "format": "text",
+          "absent": "blank"
+        },
+        "needs": "topic_2_label"
+      },
+      {
+        "id": "topic-2-volume",
+        "what": "Mentions of the topic in row 2",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 15",
+          "id": 17,
+          "position": {
+            "left": 3566160,
+            "top": 3054096
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.1.volume",
+          "format": "int",
+          "template": "{value} mentions",
+          "absent": "blank"
+        },
+        "needs": "topic_2_label"
+      },
+      {
+        "id": "topic-2-text",
+        "what": "Row 2 of lists.topics_by_share (the topic named there): what it said and how it was received",
+        "kind": "narrative",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 16",
+          "id": 18,
+          "position": {
+            "left": 6172200,
+            "top": 2752344
+          }
+        },
+        "data": {
+          "section": "narratives"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 198,
+          "template_chars": 131
+        },
+        "needs": "topic_2_label"
+      },
+      {
+        "id": "topic-3-name",
+        "what": "Topic in row 3 (topics sorted by share of mentions)",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 18",
+          "id": 20,
+          "position": {
+            "left": 548640,
+            "top": 3401568
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.2.name",
+          "format": "text",
+          "absent": "blank"
+        },
+        "needs": "topic_3_label"
+      },
+      {
+        "id": "topic-3-volume",
+        "what": "Mentions of the topic in row 3",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 21",
+          "id": 23,
+          "position": {
+            "left": 3566160,
+            "top": 3694176
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.2.volume",
+          "format": "int",
+          "template": "{value} mentions",
+          "absent": "blank"
+        },
+        "needs": "topic_3_label"
+      },
+      {
+        "id": "topic-3-text",
+        "what": "Row 3 of lists.topics_by_share (the topic named there): what it said and how it was received",
+        "kind": "narrative",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 22",
+          "id": 24,
+          "position": {
+            "left": 6172200,
+            "top": 3392424
+          }
+        },
+        "data": {
+          "section": "narratives"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 198,
+          "template_chars": 130
+        },
+        "needs": "topic_3_label"
+      },
+      {
+        "id": "topic-4-name",
+        "what": "Topic in row 4 (topics sorted by share of mentions)",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 24",
+          "id": 26,
+          "position": {
+            "left": 548640,
+            "top": 4041648
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.3.name",
+          "format": "text",
+          "absent": "blank"
+        },
+        "needs": "topic_4_label"
+      },
+      {
+        "id": "topic-4-volume",
+        "what": "Mentions of the topic in row 4",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 27",
+          "id": 29,
+          "position": {
+            "left": 3566160,
+            "top": 4334256
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.3.volume",
+          "format": "int",
+          "template": "{value} mentions",
+          "absent": "blank"
+        },
+        "needs": "topic_4_label"
+      },
+      {
+        "id": "topic-4-text",
+        "what": "Row 4 of lists.topics_by_share (the topic named there): what it said and how it was received",
+        "kind": "narrative",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 28",
+          "id": 30,
+          "position": {
+            "left": 6172200,
+            "top": 4032504
+          }
+        },
+        "data": {
+          "section": "narratives"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 198,
+          "template_chars": 80
+        },
+        "needs": "topic_4_label"
+      },
+      {
+        "id": "topic-5-name",
+        "what": "Topic in row 5 (topics sorted by share of mentions)",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 30",
+          "id": 32,
+          "position": {
+            "left": 548640,
+            "top": 4681728
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.4.name",
+          "format": "text",
+          "absent": "blank"
+        },
+        "needs": "topic_5_label"
+      },
+      {
+        "id": "topic-5-volume",
+        "what": "Mentions of the topic in row 5",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 33",
+          "id": 35,
+          "position": {
+            "left": 3566160,
+            "top": 4974336
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.4.volume",
+          "format": "int",
+          "template": "{value} mentions",
+          "absent": "blank"
+        },
+        "needs": "topic_5_label"
+      },
+      {
+        "id": "topic-5-text",
+        "what": "Row 5 of lists.topics_by_share (the topic named there): what it said and how it was received",
+        "kind": "narrative",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 34",
+          "id": 36,
+          "position": {
+            "left": 6172200,
+            "top": 4672584
+          }
+        },
+        "data": {
+          "section": "narratives"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 198,
+          "template_chars": 144
+        },
+        "needs": "topic_5_label"
+      },
+      {
+        "id": "topic-6-name",
+        "what": "Topic in row 6 (topics sorted by share of mentions)",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 36",
+          "id": 38,
+          "position": {
+            "left": 548640,
+            "top": 5321808
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.5.name",
+          "format": "text",
+          "absent": "blank"
+        },
+        "needs": "topic_6_label"
+      },
+      {
+        "id": "topic-6-volume",
+        "what": "Mentions of the topic in row 6",
+        "kind": "text",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 39",
+          "id": 41,
+          "position": {
+            "left": 3566160,
+            "top": 5614416
+          }
+        },
+        "data": {
+          "value": "lists.topics_by_share.5.volume",
+          "format": "int",
+          "template": "{value} mentions",
+          "absent": "blank"
+        },
+        "needs": "topic_6_label"
+      },
+      {
+        "id": "topic-6-text",
+        "what": "Row 6 of lists.topics_by_share (the topic named there): what it said and how it was received",
+        "kind": "narrative",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 40",
+          "id": 42,
+          "position": {
+            "left": 6172200,
+            "top": 5312664
+          }
+        },
+        "data": {
+          "section": "narratives"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 198,
+          "template_chars": 132
+        },
+        "needs": "topic_6_label"
+      },
+      {
+        "id": "topics-footnote",
+        "what": "Topics footnote",
+        "kind": "narrative",
+        "slide": {
+          "number": 6,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 41",
+          "id": 43,
+          "position": {
+            "left": 548640,
+            "top": 5989320
+          }
+        },
+        "data": {
+          "section": "narratives"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 150,
+          "template_chars": 150
+        }
+      },
+      {
+        "id": "coverage-title",
+        "what": "Coverage headline",
+        "kind": "narrative",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 3,
+          "position": {
+            "left": 548640,
+            "top": 676656
+          }
+        },
+        "data": {
+          "section": "coverage"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 110,
+          "template_chars": 110
+        }
+      },
+      {
+        "id": "coverage-caption",
+        "what": "Coverage caption",
+        "kind": "label",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 4,
+          "position": {
+            "left": 548640,
+            "top": 1645920
+          }
+        },
+        "data": {
+          "template": "The five news stories with the highest reach, {period_start:%b %-d} to {period_end:%b %-d}: one per outlet, news aggregators left out."
+        }
+      },
+      {
+        "id": "story-1-outlet",
+        "what": "Story 1 outlet",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 4",
+          "id": 6,
+          "position": {
+            "left": 731520,
+            "top": 2093976
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.0.publication",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-1-meta",
+        "what": "Story 1 date and reach",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 5",
+          "id": 7,
+          "position": {
+            "left": 731520,
+            "top": 2350008
+          }
+        },
+        "data": {
+          "values": {
+            "d": {
+              "value": "ranked_lists.stories_by_reach.0.date",
+              "format": "date:%b %-d"
+            },
+            "r": {
+              "value": "ranked_lists.stories_by_reach.0.value",
+              "format": "abbr"
+            }
+          },
+          "template": "{d} · reach {r}",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-1-link",
+        "what": "Story 1 link",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 6",
+          "id": 8,
+          "position": {
+            "left": 731520,
+            "top": 2587752
+          }
+        },
+        "data": {
+          "template": "Read the story",
+          "link": "ranked_lists.stories_by_reach.0.url",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-1-headline",
+        "what": "Story 1 headline",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 7",
+          "id": 9,
+          "position": {
+            "left": 3246120,
+            "top": 2093976
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.0.title",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-1-summary",
+        "what": "Story 1 summary",
+        "kind": "narrative",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 8",
+          "id": 10,
+          "position": {
+            "left": 7086600,
+            "top": 2093976
+          }
+        },
+        "data": {
+          "section": "coverage"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 160,
+          "template_chars": 103
+        }
+      },
+      {
+        "id": "story-2-outlet",
+        "what": "Story 2 outlet",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 9",
+          "id": 11,
+          "position": {
+            "left": 731520,
+            "top": 2916936
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.1.publication",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-2-meta",
+        "what": "Story 2 date and reach",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 10",
+          "id": 12,
+          "position": {
+            "left": 731520,
+            "top": 3172968
+          }
+        },
+        "data": {
+          "values": {
+            "d": {
+              "value": "ranked_lists.stories_by_reach.1.date",
+              "format": "date:%b %-d"
+            },
+            "r": {
+              "value": "ranked_lists.stories_by_reach.1.value",
+              "format": "abbr"
+            }
+          },
+          "template": "{d} · reach {r}",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-2-link",
+        "what": "Story 2 link",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 11",
+          "id": 13,
+          "position": {
+            "left": 731520,
+            "top": 3410712
+          }
+        },
+        "data": {
+          "template": "Read the story",
+          "link": "ranked_lists.stories_by_reach.1.url",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-2-headline",
+        "what": "Story 2 headline",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 12",
+          "id": 14,
+          "position": {
+            "left": 3246120,
+            "top": 2916936
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.1.title",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-2-summary",
+        "what": "Story 2 summary",
+        "kind": "narrative",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 13",
+          "id": 15,
+          "position": {
+            "left": 7086600,
+            "top": 2916936
+          }
+        },
+        "data": {
+          "section": "coverage"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 160,
+          "template_chars": 101
+        }
+      },
+      {
+        "id": "story-3-outlet",
+        "what": "Story 3 outlet",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 15",
+          "id": 17,
+          "position": {
+            "left": 731520,
+            "top": 3739896
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.2.publication",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-3-meta",
+        "what": "Story 3 date and reach",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 16",
+          "id": 18,
+          "position": {
+            "left": 731520,
+            "top": 3995928
+          }
+        },
+        "data": {
+          "values": {
+            "d": {
+              "value": "ranked_lists.stories_by_reach.2.date",
+              "format": "date:%b %-d"
+            },
+            "r": {
+              "value": "ranked_lists.stories_by_reach.2.value",
+              "format": "abbr"
+            }
+          },
+          "template": "{d} · reach {r}",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-3-link",
+        "what": "Story 3 link",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 17",
+          "id": 19,
+          "position": {
+            "left": 731520,
+            "top": 4233672
+          }
+        },
+        "data": {
+          "template": "Read the story",
+          "link": "ranked_lists.stories_by_reach.2.url",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-3-headline",
+        "what": "Story 3 headline",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 18",
+          "id": 20,
+          "position": {
+            "left": 3246120,
+            "top": 3739896
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.2.title",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-3-summary",
+        "what": "Story 3 summary",
+        "kind": "narrative",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 19",
+          "id": 21,
+          "position": {
+            "left": 7086600,
+            "top": 3739896
+          }
+        },
+        "data": {
+          "section": "coverage"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 160,
+          "template_chars": 137
+        }
+      },
+      {
+        "id": "story-4-outlet",
+        "what": "Story 4 outlet",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 20",
+          "id": 22,
+          "position": {
+            "left": 731520,
+            "top": 4562856
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.3.publication",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-4-meta",
+        "what": "Story 4 date and reach",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 21",
+          "id": 23,
+          "position": {
+            "left": 731520,
+            "top": 4818888
+          }
+        },
+        "data": {
+          "values": {
+            "d": {
+              "value": "ranked_lists.stories_by_reach.3.date",
+              "format": "date:%b %-d"
+            },
+            "r": {
+              "value": "ranked_lists.stories_by_reach.3.value",
+              "format": "abbr"
+            }
+          },
+          "template": "{d} · reach {r}",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-4-link",
+        "what": "Story 4 link",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 22",
+          "id": 24,
+          "position": {
+            "left": 731520,
+            "top": 5056632
+          }
+        },
+        "data": {
+          "template": "Read the story",
+          "link": "ranked_lists.stories_by_reach.3.url",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-4-headline",
+        "what": "Story 4 headline",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 23",
+          "id": 25,
+          "position": {
+            "left": 3246120,
+            "top": 4562856
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.3.title",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-4-summary",
+        "what": "Story 4 summary",
+        "kind": "narrative",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 24",
+          "id": 26,
+          "position": {
+            "left": 7086600,
+            "top": 4562856
+          }
+        },
+        "data": {
+          "section": "coverage"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 160,
+          "template_chars": 132
+        }
+      },
+      {
+        "id": "story-5-outlet",
+        "what": "Story 5 outlet",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 26",
+          "id": 28,
+          "position": {
+            "left": 731520,
+            "top": 5385816
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.4.publication",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-5-meta",
+        "what": "Story 5 date and reach",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 27",
+          "id": 29,
+          "position": {
+            "left": 731520,
+            "top": 5641848
+          }
+        },
+        "data": {
+          "values": {
+            "d": {
+              "value": "ranked_lists.stories_by_reach.4.date",
+              "format": "date:%b %-d"
+            },
+            "r": {
+              "value": "ranked_lists.stories_by_reach.4.value",
+              "format": "abbr"
+            }
+          },
+          "template": "{d} · reach {r}",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-5-link",
+        "what": "Story 5 link",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 28",
+          "id": 30,
+          "position": {
+            "left": 731520,
+            "top": 5879592
+          }
+        },
+        "data": {
+          "template": "Read the story",
+          "link": "ranked_lists.stories_by_reach.4.url",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-5-headline",
+        "what": "Story 5 headline",
+        "kind": "text",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 29",
+          "id": 31,
+          "position": {
+            "left": 3246120,
+            "top": 5385816
+          }
+        },
+        "data": {
+          "value": "ranked_lists.stories_by_reach.4.title",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "story-5-summary",
+        "what": "Story 5 summary",
+        "kind": "narrative",
+        "slide": {
+          "number": 7,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 30",
+          "id": 32,
+          "position": {
+            "left": 7086600,
+            "top": 5385816
+          }
+        },
+        "data": {
+          "section": "coverage"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 160,
+          "template_chars": 97
+        }
+      },
+      {
+        "id": "tags-title",
+        "what": "Hashtags headline",
+        "kind": "narrative",
+        "slide": {
+          "number": 8,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 3,
+          "position": {
+            "left": 548640,
+            "top": 676656
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 100,
+          "template_chars": 92
+        }
+      },
+      {
+        "id": "tags-chart",
+        "what": "Posts per hashtag, the two most negative highlighted",
+        "kind": "chart",
+        "slide": {
+          "number": 8,
+          "title": null
+        },
+        "shape": {
+          "name": "Chart 0",
+          "id": 4,
+          "position": {
+            "left": 411480,
+            "top": 1783080
+          }
+        },
+        "data": {
+          "rows": "ranked_lists.hashtags_by_volume",
+          "category": "name",
+          "reverse": true,
+          "series": [
+            {
+              "series": "Posts",
+              "value": "value",
+              "pick": {
+                "except_top": 2,
+                "by": "negative_pct"
+              }
+            },
+            {
+              "series": "Leak tags",
+              "value": "value",
+              "pick": {
+                "top": 2,
+                "by": "negative_pct"
+              }
+            }
+          ]
+        },
+        "expect": {
+          "chart_type": "BAR_STACKED",
+          "series": [
+            "Posts",
+            "Leak tags"
+          ]
+        }
+      },
+      {
+        "id": "tags-caption",
+        "what": "Hashtags caption",
+        "kind": "label",
+        "slide": {
+          "number": 8,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 5,
+          "position": {
+            "left": 548640,
+            "top": 5989320
+          }
+        },
+        "data": {
+          "template": "Posts using each hashtag, {prior_start:%b %-d} to {period_end:%b %-d}, across every platform (retweets excluded)."
+        }
+      },
+      {
+        "id": "tags-negative-1",
+        "what": "Most negative hashtag 1: share",
+        "kind": "text",
+        "slide": {
+          "number": 8,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 4",
+          "id": 7,
+          "position": {
+            "left": 7406640,
+            "top": 2103120
+          }
+        },
+        "data": {
+          "value": "ranked_lists.hashtags_by_volume[highest negative_pct].negative_pct",
+          "format": "pct0",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "tags-negative-1-name",
+        "what": "Most negative hashtag 1: name",
+        "kind": "text",
+        "slide": {
+          "number": 8,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 5",
+          "id": 8,
+          "position": {
+            "left": 7406640,
+            "top": 2697480
+          }
+        },
+        "data": {
+          "value": "ranked_lists.hashtags_by_volume[highest negative_pct].name",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "tags-negative-2",
+        "what": "Most negative hashtag 2: share",
+        "kind": "text",
+        "slide": {
+          "number": 8,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 6",
+          "id": 9,
+          "position": {
+            "left": 9509760,
+            "top": 2103120
+          }
+        },
+        "data": {
+          "value": "ranked_lists.hashtags_by_volume[highest negative_pct 2].negative_pct",
+          "format": "pct0",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "tags-negative-2-name",
+        "what": "Most negative hashtag 2: name",
+        "kind": "text",
+        "slide": {
+          "number": 8,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 7",
+          "id": 10,
+          "position": {
+            "left": 9509760,
+            "top": 2697480
+          }
+        },
+        "data": {
+          "value": "ranked_lists.hashtags_by_volume[highest negative_pct 2].name",
+          "format": "text",
+          "absent": "blank"
+        }
+      },
+      {
+        "id": "tags-text",
+        "what": "Hashtags commentary",
+        "kind": "narrative",
+        "slide": {
+          "number": 8,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 8",
+          "id": 11,
+          "position": {
+            "left": 7406640,
+            "top": 3063240
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 3,
+          "chars": 701,
+          "template_chars": 389
+        }
+      },
+      {
+        "id": "voices-title",
+        "what": "Voices headline",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 3,
+          "position": {
+            "left": 548640,
+            "top": 676656
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 100,
+          "template_chars": 91
+        }
+      },
+      {
+        "id": "voices-caption",
+        "what": "Voices caption",
+        "kind": "label",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 2",
+          "id": 4,
+          "position": {
+            "left": 548640,
+            "top": 1645920
+          }
+        },
+        "data": {
+          "template": "{prior_start:%b %-d} to {period_end:%b %-d}. Engagement covers Instagram, Facebook, TikTok, YouTube and Reddit. X posts are ranked by estimated reach and paraphrased."
+        }
+      },
+      {
+        "id": "voice-1",
+        "what": "Voice 1: account, platform and audience, and what it posted",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 6",
+          "id": 8,
+          "position": {
+            "left": 1097280,
+            "top": 2267712
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 26,
+          "template_chars": 12
+        }
+      },
+      {
+        "id": "voice-1-meta",
+        "what": "Voice 1: platform and figure",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 7",
+          "id": 9,
+          "position": {
+            "left": 749808,
+            "top": 2651760
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 88,
+          "template_chars": 26
+        }
+      },
+      {
+        "id": "voice-1-text",
+        "what": "Voice 1: what it posted",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 8",
+          "id": 10,
+          "position": {
+            "left": 749808,
+            "top": 2971800
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 191,
+          "template_chars": 111
+        }
+      },
+      {
+        "id": "voice-2",
+        "what": "Voice 2: account, platform and audience, and what it posted",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 12",
+          "id": 14,
+          "position": {
+            "left": 4800600,
+            "top": 2267712
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 26,
+          "template_chars": 14
+        }
+      },
+      {
+        "id": "voice-2-meta",
+        "what": "Voice 2: platform and figure",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 13",
+          "id": 15,
+          "position": {
+            "left": 4453128,
+            "top": 2651760
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 88,
+          "template_chars": 30
+        }
+      },
+      {
+        "id": "voice-2-text",
+        "what": "Voice 2: what it posted",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 14",
+          "id": 16,
+          "position": {
+            "left": 4453128,
+            "top": 2971800
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 191,
+          "template_chars": 129
+        }
+      },
+      {
+        "id": "voice-3",
+        "what": "Voice 3: account, platform and audience, and what it posted",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 18",
+          "id": 20,
+          "position": {
+            "left": 1097280,
+            "top": 4279392
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 26,
+          "template_chars": 6
+        }
+      },
+      {
+        "id": "voice-3-meta",
+        "what": "Voice 3: platform and figure",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 19",
+          "id": 21,
+          "position": {
+            "left": 749808,
+            "top": 4663440
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 88,
+          "template_chars": 28
+        }
+      },
+      {
+        "id": "voice-3-text",
+        "what": "Voice 3: what it posted",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 20",
+          "id": 22,
+          "position": {
+            "left": 749808,
+            "top": 4983480
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 191,
+          "template_chars": 119
+        }
+      },
+      {
+        "id": "voice-4",
+        "what": "Voice 4: account, platform and audience, and what it posted",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 24",
+          "id": 26,
+          "position": {
+            "left": 4800600,
+            "top": 4279392
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 26,
+          "template_chars": 8
+        }
+      },
+      {
+        "id": "voice-4-meta",
+        "what": "Voice 4: platform and figure",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 25",
+          "id": 27,
+          "position": {
+            "left": 4453128,
+            "top": 4663440
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 88,
+          "template_chars": 24
+        }
+      },
+      {
+        "id": "voice-4-text",
+        "what": "Voice 4: what it posted",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 26",
+          "id": 28,
+          "position": {
+            "left": 4453128,
+            "top": 4983480
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 191,
+          "template_chars": 114
+        }
+      },
+      {
+        "id": "own-title",
+        "what": "Own account panel heading",
+        "kind": "label",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 28",
+          "id": 30,
+          "position": {
+            "left": 8366760,
+            "top": 2331720
+          }
+        },
+        "data": {
+          "template": "{brand}'s own account",
+          "case": "upper"
+        },
+        "needs": "own_account"
+      },
+      {
+        "id": "own-account",
+        "what": "The brand's own account",
+        "kind": "text",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 29",
+          "id": 31,
+          "position": {
+            "left": 8366760,
+            "top": 2651760
+          }
+        },
+        "data": {
+          "value": "ranked_lists.own_posts_by_engagement.0.author",
+          "format": "text",
+          "template": "@{value}"
+        },
+        "needs": "own_account"
+      },
+      {
+        "id": "own-engagement",
+        "what": "Its top post's engagement",
+        "kind": "text",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 30",
+          "id": 32,
+          "position": {
+            "left": 8366760,
+            "top": 3154680
+          }
+        },
+        "data": {
+          "value": "ranked_lists.own_posts_by_engagement.0.value",
+          "format": "abbr",
+          "template": "{value} engagements"
+        },
+        "needs": "own_account"
+      },
+      {
+        "id": "own-text",
+        "what": "Its top posts",
+        "kind": "narrative",
+        "slide": {
+          "number": 9,
+          "title": null
+        },
+        "shape": {
+          "name": "Text 31",
+          "id": 33,
+          "position": {
+            "left": 8366760,
+            "top": 3931920
+          }
+        },
+        "data": {
+          "section": "voices"
+        },
+        "budget": {
+          "paragraphs": 1,
+          "chars": 348,
+          "template_chars": 177
+        },
+        "needs": "own_account"
+      }
+    ],
+    "drawn_on": "war-room.pptx (the template's own deck), from the GTA VI launch tracker sample"
+  }
+}

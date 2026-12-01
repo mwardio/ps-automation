@@ -1,0 +1,19 @@
+{
+  "name": "ps-data-connector",
+  "displayName": "PS Data Connector",
+  "version": "1.0.0",
+  "description": "Adds the PS Data Connector, an MCP server for Brandwatch Consumer Research (BCR): projects, queries, mentions, metrics and charts. Includes two skills: report recipes, which fill your own recurring report deck from a recipe file each period, and bcr-brand-query, for building and QA-ing a brand-monitoring query.",
+  "author": {
+    "name": "Cision Professional Services"
+  },
+  "homepage": "https://github.com/mwardio/ps-automation",
+  "repository": "https://github.com/mwardio/ps-automation",
+  "keywords": [
+    "brandwatch",
+    "bcr",
+    "mcp",
+    "media-intelligence",
+    "report-recipes",
+    "brand-query"
+  ]
+}

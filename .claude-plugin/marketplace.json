@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ps-automation",
+  "description": "Claude Code plugins from Cision Professional Services.",
+  "owner": {
+    "name": "Cision Professional Services"
+  },
+  "plugins": [
+    {
+      "name": "ps-data-connector",
+      "displayName": "PS Data Connector",
+      "source": "./plugins/ps-data-connector",
+      "description": "Adds the PS Data Connector, an MCP server for Brandwatch Consumer Research (BCR): projects, queries, mentions, metrics and charts. Includes two skills: report recipes, which fill your own recurring report deck from a recipe file each period, and bcr-brand-query, for building and QA-ing a brand-monitoring query.",
+      "category": "productivity",
+      "keywords": [
+        "brandwatch",
+        "bcr",
+        "mcp",
+        "media-intelligence",
+        "report-recipes",
+        "brand-query"
+      ]
+    }
+  ]
+}
