@@ -62,6 +62,12 @@ To remove:
 /plugin marketplace remove ps-automation
 ```
 
-## Other Claude apps
+## claude.ai and the Claude desktop app
 
-claude.ai and the Claude desktop app don't use this marketplace. Add the connector there as a custom connector with the URL `https://mcp.mward.io/bcr`.
+The same marketplace works there, on any paid plan:
+
+1. Open **Customize > Plugins**, choose **Add > Add marketplace**, and enter `mwardio/ps-automation`.
+2. Add the **PS Data Connector** plugin from it.
+3. Open the plugin's **Connectors** tab. Adding a plugin doesn't add or sign in to its connector: add the connector there, then connect it and sign in with your BCR login.
+
+The skills load whether or not the connector is connected, but they need it to do anything. Plugins added there are saved to your claude.ai account and also appear in Claude Code when you sign in with the same account.
